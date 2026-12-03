@@ -215,3 +215,34 @@ a { color: inherit; }
 .player video { max-height: 82svh; max-width: 92vw; width: auto; border-radius: 12px; background: #000; margin: 0 auto; }
 .player-label { color: var(--ink); text-align: center; margin-top: 12px; font-weight: 600; }
 .player .close { position: absolute; top: -48px; right: 0; width: 40px; height: 40px; border-radius: 50%; border: 0; background: var(--accent); color: var(--on-accent); font-size: 26px; line-height: 1; cursor: pointer; }
+
+/* ===== Hero tagline ===== */
+.hero-tagline { margin-top: 10px; font-size: clamp(20px, 2.2vw, 28px); font-weight: 600; letter-spacing: -.02em; line-height: 1.2; }
+
+/* ===== Showreel ===== */
+.showreel { display: grid; grid-template-columns: 1fr auto; gap: clamp(32px, 6vw, 96px); align-items: center; padding-top: 110px; padding-bottom: 110px; }
+.showreel h2 { font-size: clamp(64px, 9vw, 140px); }
+.showreel-video { position: relative; width: min(360px, 80vw); aspect-ratio: 9 / 16; border-radius: 18px; overflow: hidden; background: var(--bg-2); box-shadow: 0 0 0 1px var(--line-strong), 0 30px 80px rgba(0,0,0,.5); }
+.showreel-video video { width: 100%; height: 100%; object-fit: cover; }
+.showreel-video .tag { position: absolute; left: 16px; top: 14px; display: flex; align-items: center; gap: 8px; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .14em; text-shadow: 0 1px 4px rgba(0,0,0,.6); }
+.showreel-video .tag b { width: 10px; height: 10px; border-radius: 50%; background: var(--red); animation: blink 1s steps(1) infinite; }
+@media (max-width: 860px) { .showreel { grid-template-columns: 1fr; padding-top: 72px; padding-bottom: 72px; } .showreel-video { justify-self: center; } }
+
+/* ===== Working with me ===== */
+.hire { padding: 120px 0; border-top: 1px solid var(--line); }
+.hire h2 { font-size: clamp(64px, 9vw, 140px); }
+.hire-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 56px; }
+.hire-card { background: var(--bg-2); border: 1px solid var(--line-strong); border-radius: 16px; padding: 28px 24px; }
+.hire-card b { display: block; font-family: var(--font-display); font-weight: 400; font-size: clamp(36px, 3.4vw, 52px); line-height: 1; margin-top: 18px; color: var(--accent); }
+.hire-card p { color: var(--ink-soft); font-size: 15px; margin-top: 14px; }
+.k { font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-soft); }
+.hire-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 40px; padding-top: 32px; border-top: 1px solid var(--line-strong); }
+.hire-strip p { margin-top: 8px; }
+@media (max-width: 960px) { .hire-grid { grid-template-columns: 1fr 1fr; } .hire-strip { grid-template-columns: 1fr; gap: 20px; } }
+@media (max-width: 480px) { .hire-grid { grid-template-columns: 1fr; } }
+
+/* ===== Contact buttons ===== */
+.contact-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 40px; }
+.btn-dark { background: var(--on-accent); color: var(--accent); }
+.btn-outline-dark { border: 2px solid var(--on-accent); color: var(--on-accent); }
+.contact-note { margin-top: 14px; font-weight: 500; opacity: .75; }
