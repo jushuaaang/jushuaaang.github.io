@@ -14,8 +14,24 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script>
+  // Show the film-leader intro once per visit (skipped for reduced motion).
+  try {
+    if (!sessionStorage.getItem('leaderSeen') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('leading');
+    }
+  } catch (e) {}
+</script>
 </head>
 <body>
+
+<div class="leader" aria-hidden="true">
+  <div class="leader-ring"><span class="leader-num">3</span></div>
+  <span class="leader-cross h"></span><span class="leader-cross v"></span>
+  <span class="leader-sweep"></span>
+</div>
+<div class="scrubber" aria-hidden="true"><span class="scrub-fill"></span><span class="scrub-head"></span></div>
+<div class="cursor" aria-hidden="true"><span>Play</span></div>
 
 <header class="nav">
   <a class="logo" href="#top" aria-label="Back to top"><b></b>Joshua Calonge</a>
@@ -76,7 +92,7 @@
   <section id="reel" class="showreel wrap">
     <div class="showreel-copy">
       <span class="eyebrow">Showreel · 0:38</span>
-      <h2 class="display reveal">16 ads.<br><span class="accent">38 seconds.</span></h2>
+      <h2 class="display reveal split">16 ads.<br><span class="accent">38 seconds.</span></h2>
       <p class="lead reveal">A fast cut of hooks and moments from real client work: UGC, drama, VSL, product, Pixar-style, claymation and motion graphics.</p>
       <div class="hero-cta reveal">
         <a class="btn btn-accent" href="#work">See the full ads</a>
@@ -91,16 +107,16 @@
 
   <!-- ============ STATS ============ -->
   <section class="stats wrap">
-    <div class="reveal"><b>25+</b><span>AI-powered ads delivered</span></div>
-    <div class="reveal" style="--d:.08s"><b>20</b><span>brands across health, beauty, apparel and home</span></div>
-    <div class="reveal" style="--d:.16s"><b>6+ yrs</b><span>in tech as an Android developer</span></div>
+    <div class="reveal"><b data-count="25" data-suffix="+">25+</b><span>AI-powered ads delivered</span></div>
+    <div class="reveal" style="--d:.08s"><b data-count="20">20</b><span>brands across health, beauty, apparel and home</span></div>
+    <div class="reveal" style="--d:.16s"><b data-count="6" data-suffix="+ yrs">6+ yrs</b><span>in tech as an Android developer</span></div>
   </section>
 
   <!-- ============ WORK ============ -->
   <section id="work" class="work">
     <div class="section-head wrap">
       <span class="eyebrow">Selected work</span>
-      <h2 class="display reveal">What I <span class="accent">make</span></h2>
+      <h2 class="display reveal split">What I <span class="accent">make</span></h2>
       <p class="lead reveal">Tap any video to watch it with sound. Brands are kept private, so each ad is labelled by its category.</p>
       <nav class="chips" aria-label="Jump to a format"></nav>
     </div>
@@ -112,7 +128,7 @@
     <div class="wrap about-grid">
       <div>
         <span class="eyebrow">About</span>
-        <h2 class="display reveal">From code<br>to <span class="accent">cuts.</span></h2>
+        <h2 class="display reveal split">From code<br>to <span class="accent">cuts.</span></h2>
       </div>
       <div class="about-copy">
         <p class="reveal">Six years as an <strong>Android developer</strong> (Senior since 2023) taught me to ship polished work on deadline, follow a brief to the pixel and learn any tool fast.</p>
@@ -130,7 +146,7 @@
   <!-- ============ PROCESS ============ -->
   <section id="process" class="process wrap">
     <span class="eyebrow">Workflow</span>
-    <h2 class="display reveal">How I <span class="accent">work</span></h2>
+    <h2 class="display reveal split">How I <span class="accent">work</span></h2>
     <ol class="steps">
       <li class="reveal"><span class="node">1</span><h3>Script</h3><p>Hooks and story, drafted with Claude</p></li>
       <li class="reveal" style="--d:.08s"><span class="node">2</span><h3>AI shots</h3><p>Scenes and B-roll in Higgsfield and Google Flow</p></li>
@@ -145,7 +161,7 @@
   <section id="hire" class="hire grid-bg">
     <div class="wrap">
       <span class="eyebrow">Working with me</span>
-      <h2 class="display reveal">Built for <span class="accent">ad teams.</span></h2>
+      <h2 class="display reveal split">Built for <span class="accent">ad teams.</span></h2>
       <div class="hire-grid">
         <div class="hire-card reveal"><span class="k">Turnaround</span><b>48 hrs</b><p>Most short-form ads delivered within two days of an approved script.</p></div>
         <div class="hire-card reveal" style="--d:.06s"><span class="k">Hooks</span><b>3–5</b><p>Hook variations per ad, so you can test openings without re-editing.</p></div>
@@ -193,5 +209,6 @@
 </dialog>
 
 <script src="main.js"></script>
+<script src="fx.js"></script>
 </body>
 </html>

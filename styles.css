@@ -246,3 +246,64 @@ a { color: inherit; }
 .btn-dark { background: var(--on-accent); color: var(--accent); }
 .btn-outline-dark { border: 2px solid var(--on-accent); color: var(--on-accent); }
 .contact-note { margin-top: 14px; font-weight: 500; opacity: .75; }
+
+/* ===== 1. Film-leader intro ===== */
+.leader { display: none; }
+html.leading { overflow: hidden; }
+html.leading .leader {
+  display: grid; place-items: center; position: fixed; inset: 0; z-index: 100;
+  background: var(--bg); transition: opacity .45s ease, transform .45s var(--ease);
+}
+html.leading .hero *, html.leading .hero *::before { animation-play-state: paused !important; }
+.leader.out { opacity: 0; transform: scale(1.04); }
+.leader-ring {
+  width: min(56vmin, 360px); aspect-ratio: 1; border-radius: 50%;
+  border: 3px solid var(--ink); display: grid; place-items: center; position: relative;
+  box-shadow: inset 0 0 0 14px var(--bg), inset 0 0 0 16px var(--line-strong);
+}
+.leader-num { font-family: var(--font-display); font-size: min(34vmin, 220px); line-height: 1; color: var(--accent); }
+.leader.tick .leader-num { animation: leaderPop .34s var(--ease); }
+@keyframes leaderPop { from { transform: scale(1.25); opacity: .3; } to { transform: none; opacity: 1; } }
+.leader-cross { position: absolute; background: var(--line-strong); }
+.leader-cross.h { left: 0; right: 0; top: 50%; height: 1px; }
+.leader-cross.v { top: 0; bottom: 0; left: 50%; width: 1px; }
+.leader-sweep {
+  position: absolute; width: min(56vmin, 360px); aspect-ratio: 1; border-radius: 50%;
+  background: conic-gradient(rgba(198, 244, 50, .22) 0deg, transparent 0deg);
+  animation: leaderSweep .34s linear infinite;
+}
+@property --a { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.leader-sweep { background: conic-gradient(rgba(198, 244, 50, .22) var(--a), transparent var(--a)); }
+@keyframes leaderSweep { from { --a: 0deg; } to { --a: 360deg; } }
+
+/* ===== 2. Scroll playhead ===== */
+.scrubber { position: fixed; top: 0; left: 0; right: 0; height: 4px; z-index: 60; pointer-events: none;
+  background: repeating-linear-gradient(90deg, rgba(242,240,234,.14) 0 1px, transparent 1px 24px); }
+.scrub-fill { position: absolute; inset: 0; background: var(--accent); transform-origin: left; transform: scaleX(0); }
+.scrub-head { position: absolute; top: 0; left: 0; width: 2px; height: 12px; margin-left: -1px; background: var(--accent); box-shadow: 0 0 10px var(--accent); }
+.scrub-head::before { content: ""; position: absolute; top: 10px; left: -5px; border: 6px solid transparent; border-top: 8px solid var(--accent); border-bottom: 0; }
+
+/* ===== 4. Letter-by-letter titles ===== */
+.split.reveal { opacity: 1; transform: none; }
+.split .w { display: inline-block; white-space: nowrap; }
+.split .ch { display: inline-block; opacity: 0; transform: translateY(.55em) rotate(4deg); filter: blur(6px);
+  transition: opacity .5s ease, transform .7s var(--ease), filter .5s ease; transition-delay: calc(var(--i) * 28ms); }
+.split.in .ch { opacity: 1; transform: none; filter: none; }
+
+/* ===== 5. PLAY cursor + tilt ===== */
+.cursor { position: fixed; left: 0; top: 0; z-index: 70; pointer-events: none; width: 0; height: 0; }
+.cursor span {
+  position: absolute; left: -44px; top: -44px; width: 88px; height: 88px; border-radius: 50%;
+  background: var(--accent); color: var(--on-accent); display: grid; place-items: center;
+  font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+  transform: scale(0); transition: transform .3s var(--ease);
+}
+.cursor.on span { transform: scale(1); }
+.has-cursor .card { cursor: none; }
+.has-cursor .card .play { display: none; }
+.card.in { transition: opacity .8s ease, transform .25s ease-out; will-change: transform; }
+
+@media (prefers-reduced-motion: reduce) {
+  .split .ch { opacity: 1; transform: none; filter: none; }
+  .scrub-head { box-shadow: none; }
+}
