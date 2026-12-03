@@ -2,7 +2,7 @@
 const FORMATS = [
   { id: 'ugc', title: 'UGC Ads', desc: 'Creator-style ads that feel native to the feed: real voices, real reactions, fast hooks.', videos: [
     { id: 'ugc-1', label: 'Cleaning cloth', kind: 'UGC Ad', dur: '0:56' },
-    { id: 'ugc-2', label: 'Supplement', kind: 'UGC Ad · Italian', dur: '0:37' },
+    { id: 'ugc-2', label: 'Supplement', kind: 'UGC Ad', dur: '0:37' },
     { id: 'ugc-3', label: 'Travel accessory', kind: 'UGC Mash-up', dur: '0:40' } ] },
   { id: 'drama', title: 'Drama Ads', desc: 'Short, story-driven ads with a hook, a twist and a payoff that lands on the product.', videos: [
     { id: 'drama-1', label: 'Night-driving glasses', kind: 'Drama Ad', dur: '1:37' },
@@ -12,12 +12,12 @@ const FORMATS = [
     { id: 'vsl-1', label: 'Supplement', kind: 'Doctor-led VSL', dur: '4:05' },
     { id: 'vsl-2', label: 'Gut health', kind: 'VSL', dur: '1:50' } ] },
   { id: 'product', title: 'Product Ads', desc: 'Clean showcases that make the product the hero of every frame.', videos: [
-    { id: 'product-1', label: 'Fitness product', kind: 'Demo Ad · Swedish', dur: '0:21' },
+    { id: 'product-1', label: 'Fitness product', kind: 'Demo Ad', dur: '0:21' },
     { id: 'product-2', label: 'Creative gadget', kind: 'Product Ad', dur: '0:15' },
     { id: 'product-3', label: 'Skincare', kind: 'Product Ad', dur: '0:56' } ] },
   { id: 'pixar', title: 'Pixar-Style', desc: '3D and cartoon characters, created with AI and edited to tell a story.', still: 'img/pixar.jpg', videos: [
-    { id: 'pixar-2', label: 'Health product', kind: '3D Animated Ad · Polish', dur: '1:54' },
-    { id: 'pixar-3', label: 'Home appliance', kind: '3D Animated Ad · German', dur: '1:52' },
+    { id: 'pixar-2', label: 'Health product', kind: '3D Animated Ad', dur: '1:54' },
+    { id: 'pixar-3', label: 'Home appliance', kind: '3D Animated Ad', dur: '1:52' },
     { id: 'pixar-1', label: 'Home product', kind: '2D Cartoon Ad', dur: '1:25' } ] },
   { id: 'clay', title: 'Claymation', desc: 'The warm, handmade look of stop-motion, created with AI for brands that want charm.', still: 'img/clay.jpg', videos: [
     { id: 'clay-1', label: 'Bedding', kind: 'Claymation Character Ad', dur: '1:50' } ] },

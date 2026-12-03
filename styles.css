@@ -120,10 +120,10 @@ a { color: inherit; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 
 /* ===== Stats ===== */
-.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; padding-top: 64px; padding-bottom: 64px; border-bottom: 1px solid var(--line); }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding-top: 64px; padding-bottom: 64px; border-bottom: 1px solid var(--line); }
 .stats b { display: block; font-family: var(--font-display); font-weight: 400; font-size: clamp(48px, 6vw, 80px); line-height: 1; color: var(--accent); }
 .stats span { display: block; margin-top: 10px; color: var(--ink-soft); font-size: 15px; max-width: 220px; }
-@media (max-width: 760px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 760px) { .stats { grid-template-columns: 1fr; } }
 
 /* ===== Work ===== */
 .work { padding: 96px 0 40px; }
