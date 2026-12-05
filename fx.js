@@ -89,6 +89,27 @@
     title.setAttribute('aria-label', title.textContent.replace(/\s+/g, ' ').trim());
   });
 
+  // ---- 6. Word-by-word blur reveal ----
+  document.querySelectorAll('.blurwords').forEach((p) => {
+    let i = 0;
+    const walk = (node) => {
+      [...node.childNodes].forEach((child) => {
+        if (child.nodeType === 3) {
+          const frag = document.createDocumentFragment();
+          child.textContent.split(/(\s+)/).forEach((part) => {
+            if (!part) return;
+            if (/^\s+$/.test(part)) { frag.append(document.createTextNode(part)); return; }
+            const w = document.createElement('span');
+            w.className = 'bw'; w.textContent = part; w.style.setProperty('--i', i++);
+            frag.append(w);
+          });
+          child.replaceWith(frag);
+        } else if (child.nodeType === 1) walk(child);
+      });
+    };
+    walk(p);
+  });
+
   // ---- 5. PLAY cursor + card tilt (mouse only) ----
   const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
   const cursor = document.querySelector('.cursor');

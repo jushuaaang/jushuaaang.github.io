@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=8">
 <script>
   // Show the film-leader intro once per visit (skipped for reduced motion).
   try {
@@ -93,7 +93,7 @@
     <div class="showreel-copy">
       <span class="eyebrow">Showreel · 0:38</span>
       <h2 class="display reveal split">16 ads.<br><span class="accent">38 seconds.</span></h2>
-      <p class="lead reveal">A fast cut of hooks and moments from real client work: UGC, drama, VSL, product, Pixar-style, claymation and motion graphics.</p>
+      <p class="lead reveal blurwords">A fast cut of hooks and moments from real client work: UGC, drama, VSL, product, Pixar-style, claymation and motion graphics.</p>
       <div class="hero-cta reveal">
         <a class="btn btn-accent" href="#work">See the full ads</a>
         <a class="btn btn-ghost" href="#contact">Hire me</a>
@@ -117,7 +117,7 @@
     <div class="section-head wrap">
       <span class="eyebrow">Selected work</span>
       <h2 class="display reveal split">What I <span class="accent">make</span></h2>
-      <p class="lead reveal">Tap any video to watch it with sound. Brands are kept private, so each ad is labelled by its category.</p>
+      <p class="lead reveal blurwords">Tap any video to watch it with sound. Brands are kept private, so each ad is labelled by its category.</p>
       <nav class="chips" aria-label="Jump to a format"></nav>
     </div>
     <div id="formats"></div>
@@ -128,11 +128,18 @@
     <div class="wrap about-grid">
       <div>
         <span class="eyebrow">About</span>
-        <h2 class="display reveal split">From code<br>to <span class="accent">cuts.</span></h2>
+        <div class="selbox reveal">
+          <span class="sel-label">About · Anton 160</span>
+          <h2 class="display split">From code<br>to <span class="accent">cuts.</span></h2>
+          <i class="hd tl"></i><i class="hd tr"></i><i class="hd bl"></i><i class="hd br"></i>
+        </div>
       </div>
       <div class="about-copy">
-        <p class="reveal">Six years as an <strong>Android developer</strong> (Senior since 2023) taught me to ship polished work on deadline, follow a brief to the pixel and learn any tool fast.</p>
-        <p class="reveal">Now I bring that to video. Since October 2026 I've been freelancing as an AI video editor for <strong>We Deliver Agency</strong>, making ads that stop the scroll, tell a story and sell, from first script to final export.</p>
+        <div class="selbox selbox-text reveal" style="--d:.5s">
+        <i class="hd tl"></i><i class="hd tr"></i><i class="hd bl"></i><i class="hd br"></i>
+        <p class="blurwords">Six years as an <strong>Android developer</strong> (Senior since 2023) taught me to ship polished work on deadline, follow a brief to the pixel and learn any tool fast.</p>
+        <p class="blurwords">Now I bring that to video. Since October 2026 I've been freelancing as an AI video editor for <strong>We Deliver Agency</strong>, making ads that stop the scroll, tell a story and sell, from first script to final export.</p>
+        </div>
         <div class="toolkit reveal">
           <span class="label">Toolkit</span>
           <ul>
@@ -208,7 +215,7 @@
   <p class="player-label"></p>
 </dialog>
 
-<script src="main.js"></script>
-<script src="fx.js"></script>
+<script src="main.js?v=7"></script>
+<script src="fx.js?v=7"></script>
 </body>
 </html>
