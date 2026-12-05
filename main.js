@@ -10,7 +10,7 @@ const FORMATS = [
     { id: 'drama-3', label: 'Menswear', kind: 'Story Ad', dur: '0:28' } ] },
   { id: 'vsl', title: 'VSL', desc: 'Video sales letters that hold attention from the first line to the buy button.', videos: [
     { id: 'vsl-1', label: 'Supplement', kind: 'Doctor-led VSL', dur: '4:05' },
-    { id: 'vsl-2', label: 'Gut health', kind: 'VSL', dur: '1:50' } ] },
+    { id: 'vsl-3', label: 'Joint supplement', kind: 'Testimonial VSL', dur: '2:36' } ] },
   { id: 'product', title: 'Product Ads', desc: 'Clean showcases that make the product the hero of every frame.', videos: [
     { id: 'product-1', label: 'Fitness product', kind: 'Demo Ad', dur: '0:21' },
     { id: 'product-2', label: 'Creative gadget', kind: 'Product Ad', dur: '0:15' },
@@ -24,7 +24,8 @@ const FORMATS = [
   { id: 'motion', title: 'Motion Graphics', desc: 'Whiteboard, illustration and animated graphics that explain the offer and keep eyes on screen.', videos: [
     { id: 'motion-1', label: 'Night-driving glasses', kind: 'Whiteboard Animation', dur: '3:25' },
     { id: 'motion-2', label: 'Supplement', kind: 'Motion Graphics Ad', dur: '1:52' },
-    { id: 'motion-3', label: 'Night-driving glasses', kind: 'Illustrated Story Ad', dur: '1:30' } ] },
+    { id: 'motion-3', label: 'Night-driving glasses', kind: 'Illustrated Story Ad', dur: '1:30' },
+    { id: 'motion-4', label: 'Eye health supplement', kind: 'Explainer Motion Ad', dur: '1:47' } ] },
 ];
 
 const el = (tag, attrs = {}, html = '') => Object.assign(document.createElement(tag), attrs, html ? { innerHTML: html } : {});

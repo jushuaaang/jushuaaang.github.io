@@ -146,6 +146,7 @@ a { color: inherit; }
 
 .reel { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 @media (max-width: 1100px) { .reel { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 861px) and (max-width: 1100px) { .reel:has(> :nth-child(4)) { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; } }
 @media (max-width: 860px) {
   .reel { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 62%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 12px; margin-right: calc(var(--gutter) * -1); padding-right: var(--gutter); }
   .reel > * { scroll-snap-align: start; }
