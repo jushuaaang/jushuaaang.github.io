@@ -10,7 +10,8 @@ const FORMATS = [
     { id: 'drama-3', label: 'Menswear', kind: 'Story Ad', dur: '0:28' } ] },
   { id: 'vsl', title: 'VSL', desc: 'Video sales letters that hold attention from the first line to the buy button.', videos: [
     { id: 'vsl-1', label: 'Supplement', kind: 'Doctor-led VSL', dur: '4:05' },
-    { id: 'vsl-3', label: 'Joint supplement', kind: 'Testimonial VSL', dur: '2:36' } ] },
+    { id: 'vsl-3', label: 'Joint supplement', kind: 'Testimonial VSL', dur: '2:36' },
+    { id: 'vsl-4', label: 'Pain relief device', kind: 'Doctor-led VSL · 16:9', dur: '1:56' } ] },
   { id: 'product', title: 'Product Ads', desc: 'Clean showcases that make the product the hero of every frame.', videos: [
     { id: 'product-1', label: 'Fitness product', kind: 'Demo Ad', dur: '0:21' },
     { id: 'product-2', label: 'Creative gadget', kind: 'Product Ad', dur: '0:15' },
@@ -20,7 +21,8 @@ const FORMATS = [
     { id: 'pixar-3', label: 'Home appliance', kind: '3D Animated Ad', dur: '1:52' },
     { id: 'pixar-1', label: 'Home product', kind: '2D Cartoon Ad', dur: '1:25' } ] },
   { id: 'clay', title: 'Claymation', desc: 'The warm, handmade look of stop-motion, created with AI for brands that want charm.', still: 'img/clay.jpg', videos: [
-    { id: 'clay-1', label: 'Bedding', kind: 'Claymation Character Ad', dur: '1:50' } ] },
+    { id: 'clay-1', label: 'Bedding', kind: 'Claymation Character Ad', dur: '1:50' },
+    { id: 'clay-2', label: 'Body soap', kind: 'Claymation Story Ad', dur: '0:36' } ] },
   { id: 'motion', title: 'Motion Graphics', desc: 'Whiteboard, illustration and animated graphics that explain the offer and keep eyes on screen.', videos: [
     { id: 'motion-1', label: 'Night-driving glasses', kind: 'Whiteboard Animation', dur: '3:25' },
     { id: 'motion-2', label: 'Supplement', kind: 'Motion Graphics Ad', dur: '1:52' },
