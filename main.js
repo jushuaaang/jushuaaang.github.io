@@ -15,7 +15,8 @@ const FORMATS = [
   { id: 'product', title: 'Product Ads', desc: 'Clean showcases that make the product the hero of every frame.', videos: [
     { id: 'product-1', label: 'Fitness product', kind: 'Demo Ad', dur: '0:21' },
     { id: 'product-2', label: 'Creative gadget', kind: 'Product Ad', dur: '0:15' },
-    { id: 'product-3', label: 'Skincare', kind: 'Product Ad', dur: '0:56' } ] },
+    { id: 'product-3', label: 'Skincare', kind: 'Product Ad', dur: '0:56' },
+    { id: 'product-4', label: 'Outdoor living', kind: 'Text-Behind-Person Ad', dur: '0:16' } ] },
   { id: 'pixar', title: 'Pixar-Style', desc: '3D and cartoon characters, created with AI and edited to tell a story.', still: 'img/pixar.jpg', videos: [
     { id: 'pixar-2', label: 'Health product', kind: '3D Animated Ad', dur: '1:54' },
     { id: 'pixar-3', label: 'Home appliance', kind: '3D Animated Ad', dur: '1:52' },
